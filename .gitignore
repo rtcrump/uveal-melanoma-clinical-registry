@@ -1,0 +1,14 @@
+.DS_Store
+Thumbs.db
+
+# Keep data files out of the repository. The data dictionary is the exception.
+*.csv
+*.xlsx
+*.xls
+*.sav
+*.dta
+*.rds
+*.parquet
+*.db
+*.sqlite
+!codebook.csv

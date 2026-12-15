@@ -2,6 +2,10 @@
 
 This project uses [semantic versioning](https://semver.org/).
 
+## Unreleased
+
+- Rewrote the README in plainer sentences, with the import and setup steps numbered. The facts are unchanged.
+
 ## 0.1.0 (beta) — 15 December 2026
 
 First public release of the data dictionary and empty database schema for the Uveal Melanoma Clinical Registry, from the Alberta Ocular Brachytherapy Program (AOBP). No patient data is included.
